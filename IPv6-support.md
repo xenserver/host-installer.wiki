@@ -8,4 +8,7 @@ Most low-level fixed for XAPI seem to be merged already, also the OCAML-url patc
    - Likely https://github.com/xapi-project/xsconsole/pull/4 should to be merged next, before `host-installer`, then both can be tested together.
 2. `host-installer`
    - https://github.com/xenserver/host-installer/pull/2 (looks like a good start, should work for static IP)
-   - Possiby more PRs for DHCPv6 and Autoconf
+   - Possibly more PRs for DHCPv6 and Autoconf
+
+
+PS: A great "Rosetta Stone"-like resource for IPv6: https://github.com/zbetcheckin/IPv6
